@@ -7,7 +7,7 @@ cask "diskledger" do
   desc "Inspect developer storage and track free space"
   homepage "https://github.com/akramhusseini/DiskLedger"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Disk Ledger.app"
 
